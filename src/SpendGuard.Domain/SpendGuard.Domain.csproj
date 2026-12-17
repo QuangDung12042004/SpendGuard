@@ -1,0 +1,7 @@
+<!-- =============================================================================
+     File: SpendGuard.Domain.csproj
+     Mục đích: Định nghĩa project MSBuild cho tầng Domain thuần (SpendGuard.Domain) với 0 phụ thuộc bên ngoài.
+     Tác dụng: Đóng gói các Primitives, Value Object Money, Enums, Domain Events và 15 Entities thuộc 5 Bounded Contexts làm lõi nghiệp vụ bất biến cho toàn bộ SpendGuard.
+     ============================================================================= -->
+<Project Sdk="Microsoft.NET.Sdk">
+</Project>

@@ -1,0 +1,20 @@
+<!--
+=============================================================================
+File: SpendGuard.UseCases.csproj
+Mục đích: Định nghĩa project tầng Application (UseCases) và các thư viện phụ thuộc.
+Tác dụng: Cấu hình tham chiếu tới SpendGuard.Domain cùng Ardalis.Specification,
+          FluentValidation và Mediator.Abstractions theo Central Package Management.
+=============================================================================
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\SpendGuard.Domain\SpendGuard.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Ardalis.Specification" />
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+    <PackageReference Include="Mediator.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+</Project>

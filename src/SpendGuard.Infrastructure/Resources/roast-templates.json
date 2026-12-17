@@ -1,0 +1,35 @@
+{
+  "$comment": "File: roast-templates.json | Mục đích: Kho mẫu câu thoại 3 mảnh [Opener + Data Evidence + Closer] cho Contextual Roast Engine (0đ phí API). | Tác dụng: Lưu trữ cấu trúc 6 tín hiệu kích hoạt theo độ ưu tiên của SpendGuard.",
+  "signals": {
+    "BURN_RATE_RED": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    },
+    "LATE_NIGHT": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    },
+    "PAYDAY_SPLURGE": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    },
+    "REPEAT_HABIT": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    },
+    "WORK_HOURS": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    },
+    "GOOD_STREAK": {
+      "openers": [],
+      "evidences": [],
+      "closers": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+<!-- =========================================================================
+File: Directory.Build.props
+Mục đích: Cấu hình các thuộc tính MSBuild dùng chung cho toàn bộ solution SpendGuard.
+Tác dụng: Chuẩn hóa TargetFramework (.NET 10), bật Nullable, ImplicitUsings và TreatWarningsAsErrors cho mọi project.
+========================================================================= -->
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+</Project>

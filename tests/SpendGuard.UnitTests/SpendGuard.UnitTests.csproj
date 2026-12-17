@@ -1,0 +1,21 @@
+<!-- =========================================================================
+File: SpendGuard.UnitTests.csproj
+Mục đích: Định nghĩa project kiểm thử đơn vị (Unit Tests) cho SpendGuard.
+Tác dụng: Tham chiếu Domain và UseCases để kiểm thử logic nghiệp vụ thuần túy bằng xUnit.
+========================================================================= -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SpendGuard.Domain\SpendGuard.Domain.csproj" />
+    <ProjectReference Include="..\..\src\SpendGuard.UseCases\SpendGuard.UseCases.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+</Project>

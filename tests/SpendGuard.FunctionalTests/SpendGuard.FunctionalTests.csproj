@@ -1,0 +1,21 @@
+<!-- =========================================================================
+File: SpendGuard.FunctionalTests.csproj
+Mục đích: Định nghĩa project kiểm thử chức năng (Functional Tests) cho SpendGuard.Web.
+Tác dụng: Sử dụng Microsoft.AspNetCore.Mvc.Testing (WebApplicationFactory<Program>) để kiểm thử HTTP endpoints.
+========================================================================= -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SpendGuard.Web\SpendGuard.Web.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+</Project>

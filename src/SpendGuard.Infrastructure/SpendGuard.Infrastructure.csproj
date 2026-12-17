@@ -1,0 +1,25 @@
+<!-- =============================================================================
+File: SpendGuard.Infrastructure.csproj
+Mục đích: Định nghĩa cấu hình project tầng Infrastructure, tham chiếu Domain/UseCases và các NuGet packages hạ tầng.
+Tác dụng: Cung cấp EF Core, SQL Server, Ardalis.Specification.EntityFrameworkCore và MemoryCache cho SpendGuard theo mô hình Central Package Management.
+============================================================================= -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\SpendGuard.Domain\SpendGuard.Domain.csproj" />
+    <ProjectReference Include="..\SpendGuard.UseCases\SpendGuard.UseCases.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Ardalis.Specification.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\roast-templates.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

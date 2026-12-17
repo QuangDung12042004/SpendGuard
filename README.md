@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ SpendGuard — Tỉnh Tiền
+# 🛡️ SpendGuard — Vito
 
 **"Tính tiền 0 chạm — Tỉnh táo trước khi chốt đơn."**
 
